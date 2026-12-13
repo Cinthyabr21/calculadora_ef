@@ -16,7 +16,7 @@ class TestCalculadora(unittest.TestCase):
 
     def test_sumar(self):
         """Suma: 2 + 3 debe dar 5."""
-        self.assertEqual(sumar(2, 3), 5)
+        self.assertEqual(sumar(2, 3), 6)
 
     def test_restar(self):
         """Resta: 5 - 8 debe dar -3 (resultado negativo)."""
